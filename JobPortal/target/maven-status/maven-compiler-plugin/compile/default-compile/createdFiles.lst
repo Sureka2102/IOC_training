@@ -1,0 +1,6 @@
+com\example\jobportal\controller\JobController.class
+com\example\jobportal\JobPortalApplication.class
+com\example\jobportal\entity\Job.class
+com\example\jobportal\service\JobService.class
+com\example\jobportal\config\SecurityConfig.class
+com\example\jobportal\repository\JobRepository.class
