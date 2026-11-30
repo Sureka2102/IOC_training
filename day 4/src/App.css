@@ -1,0 +1,31 @@
+
+.container {
+    padding: 10px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h3 {
+    font-size: 22px;
+}
+
+input {
+    width: 200px;
+    height: 22px;
+    font-size: 16px;
+}
+
+button {
+    font-size: 16px;
+    cursor: pointer;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+.completed {
+    text-decoration: line-through;
+}
